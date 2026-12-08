@@ -54,7 +54,7 @@ jobs:
         if: inputs.stage == 'production'
         run: git merge-base --is-ancestor "$RELEASE_COMMIT" origin/main
       - uses: pnpm/action-setup@f40ffcd9367d9f12939873eb1018b921a783ffaa # v4
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0, verified 2026-11-03
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.1.0, verified 2026-11-03
         with:
           node-version: 24
           cache: pnpm
@@ -100,7 +100,7 @@ jobs:
       - name: Require a compatible prior ancestor
         run: git merge-base --is-ancestor "$ROLLBACK_COMMIT" "$RELEASE_COMMIT"
       - uses: pnpm/action-setup@f40ffcd9367d9f12939873eb1018b921a783ffaa # v4
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0, verified 2026-11-03
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.1.0, verified 2026-11-03
         with:
           node-version: 24
           cache: pnpm
